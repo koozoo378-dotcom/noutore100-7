@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100から7を引く脳トレ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="question-area">
+            <span id="current-value">100</span> - 7 = ?
+        </div>
+
+        <div id="message-area" class="message">答えを入力してください</div>
+        
+        <input type="number" id="answer-input" placeholder="答え" inputmode="numeric">
+
+        <div class="button-group">
+            <button id="submit-button" class="action-button">解答する</button>
+            <button id="answer-button" class="action-button secondary">答えを見る</button>
+            <button id="next-button" class="action-button primary" disabled>次の問題</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

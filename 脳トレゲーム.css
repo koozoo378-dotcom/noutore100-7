@@ -1,0 +1,97 @@
+/* 全体のリセットと基本フォント設定 */
+body {
+    font-family: 'Arial', 'Meiryo', sans-serif; /* 視認性の高いフォント優先 */
+    background-color: #F8F8F8; /* 薄い背景色 */
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 90%; /* 画面幅いっぱいに使う */
+    max-width: 600px;
+    padding: 30px;
+    background-color: #FFFFFF; /* 白いカード背景 */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* 問題表示エリアの設定 (最重要) */
+#question-area {
+    font-size: 5rem; /* 非常に大きな文字 */
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #000000; /* 高コントラストの黒 */
+}
+
+/* 解答入力欄の設定 */
+#answer-input {
+    font-size: 3rem; /* 答えの数字も大きく */
+    padding: 15px;
+    width: 80%;
+    margin-bottom: 25px;
+    border: 3px solid #CCCCCC;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* ボタンの共通設定 (大きく、押しやすく) */
+.action-button {
+    font-size: 1.8rem;
+    padding: 20px 30px;
+    width: 100%;
+    margin: 10px 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-weight: bold;
+}
+
+/* プライマリボタン (次の問題など) */
+.primary {
+    background-color: #007BFF; /* 青 */
+    color: white;
+}
+.primary:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+/* セカンダリボタン (答えを見る) */
+.secondary {
+    background-color: #FFC107; /* 黄色 (注意を引く) */
+    color: #333;
+}
+.secondary:hover:not(:disabled) {
+    background-color: #e0a800;
+}
+
+/* 通常のボタン (解答する) */
+#submit-button {
+    background-color: #28A745; /* 緑 */
+    color: white;
+}
+#submit-button:hover:not(:disabled) {
+    background-color: #1e7e34;
+}
+
+/* 無効なボタン (押せない状態) */
+.action-button:disabled {
+    background-color: #CCCCCC;
+    color: #666666;
+    cursor: not-allowed;
+}
+
+/* メッセージエリア */
+.message {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    min-height: 40px; /* メッセージがない時も高さを確保 */
+}
+.correct { color: #28A745; font-weight: bold; }
+.incorrect { color: #DC3545; font-weight: bold; }
+.answer-shown { color: #DC3545; font-weight: bold; } /* 答え表示時 */
